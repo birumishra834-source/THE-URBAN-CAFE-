@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#b5121b">
+  <meta name="description" content="THE URBAN CAFE - Food, Coffee & Good Vibes">
+
+  <title>THE URBAN CAFE</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fffaf5;
+      color: #171717;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 75vh;
+      padding: 25px 20px;
+      display: flex;
+      align-items: flex-end;
+
+      background:
+        linear-gradient(
+          rgba(0,0,0,0.15),
+          rgba(0,0,0,0.75)
+        ),
+        linear-gradient(135deg, #777, #222);
+
+      color: white;
+    }
+
+    .hero-content {
+      width: 100%;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #b5121b;
+      padding: 8px 14px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: clamp(45px, 12vw, 80px);
+      line-height: 0.9;
+      margin: 18px 0;
+      letter-spacing: -3px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    /* BUTTONS */
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+      color: white;
+      background: #b5121b;
+    }
+
+    .btn.green {
+      background: #159447;
+    }
+
+    .btn.white {
+      background: white;
+      color: #171717;
+    }
+
+    /* SECTIONS */
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #666;
+      margin-bottom: 25px;
+    }
+
+    /* MENU */
+    .menu {
+      display: grid;
+      gap: 12px;
+    }
+
+    .menu-item {
+      background: white;
+      padding: 18px;
+      border-radius: 16px;
+
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    }
+
+    .menu-item h3 {
+      font-size: 17px;
+    }
+
+    .price {
+      color: #b5121b;
+      font-weight: bold;
+    }
+
+    /* INFO */
+    .info {
+      display: grid;
+      gap: 15px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    }
+
+    .card strong {
+      font-size: 18px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #151515;
+      color: white;
+      text-align: center;
+      padding: 35px 20px;
+    }
+
+    footer p {
+      color: #ccc;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    /* INSTALL BUTTON */
+    #installBtn {
+      display: none;
+
+      position: fixed;
+      right: 15px;
+      bottom: 15px;
+
+      border: none;
+      background: #b5121b;
+      color: white;
+
+      padding: 14px 18px;
+      border-radius: 30px;
+
+      font-weight: bold;
+      box-shadow: 0 7px 25px rgba(0,0,0,0.3);
+
+      z-index: 1000;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+
+    <div class="hero-content">
+
+      <span class="tag">
+        CAFE • FOOD • VIBES
+      </span>
+
+      <h1>
+        THE<br>
+        URBAN CAFE
+      </h1>
+
+      <p>
+        Good Food. Great Coffee. Urban Vibes.
+      </p>
+
+      <div class="buttons">
+
+        <!-- WHATSAPP -->
+        <a
+          class="btn green"
+          href="https://wa.me/919523755123?text=Hello%20THE%20URBAN%20CAFE"
+          target="_blank">
+          💬 Order on WhatsApp
+        </a>
+
+        <!-- GOOGLE MAPS -->
+        <a
+          class="btn white"
+          href="https://maps.app.goo.gl/Ejtjf1JStbiETH4J8"
+          target="_blank">
+          📍 Get Directions
+        </a>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+  <!-- MENU -->
+  <section>
+
+    <h2>🍽️ Digital Menu</h2>
+
+    <p class="subtitle">
+      Our delicious menu
+    </p>
+
+    <div class="menu">
+
+      <div class="menu-item">
+        <h3>☕ Coffee</h3>
+        <span class="price">₹ --</span>
+      </div>
+
+      <div class="menu-item">
+        <h3>🥤 Cold Coffee</h3>
+        <span class="price">₹ --</span>
+      </div>
+
+      <div class="menu-item">
+        <h3>🍔 Burger</h3>
+        <span class="price">₹ --</span>
+      </div>
+
+      <div class="menu-item">
+        <h3>🍕 Pizza</h3>
+        <span class="price">₹ --</span>
+      </div>
+
+      <div class="menu-item">
+        <h3>🍟 French Fries</h3>
+        <span class="price">₹ --</span>
+      </div>
+
+      <div class="menu-item">
+        <h3>🍹 Cold Drinks</h3>
+        <span class="price">₹ --</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- LOCATION -->
+  <section>
+
+    <h2>📍 Visit Us</h2>
+
+    <p class="subtitle">
+      Come and enjoy the urban vibe.
+    </p>
+
+    <div class="info">
+
+      <div class="card">
+
+        <strong>THE URBAN CAFE</strong>
+
+        <p style="margin:10px 0 18px;">
+          Darbhanga, Bihar
+        </p>
+
+        <a
+          class="btn"
+          href="https://maps.app.goo.gl/Ejtjf1JStbiETH4J8"
+          target="_blank">
+          Open Google Maps
+        </a>
+
+      </div>
+
+
+      <!-- PHONE -->
+      <div class="card">
+
+        <strong>📞 Contact Us</strong>
+
+        <p style="margin:10px 0 18px;">
+          095237 55123
+        </p>
+
+        <div class="buttons">
+
+          <a
+            class="btn green"
+            href="tel:+919523755123">
+            📞 Call Now
+          </a>
+
+          <a
+            class="btn green"
+            href="https://wa.me/919523755123"
+            target="_blank">
+            💬 WhatsApp
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <h3>
+      THE URBAN CAFE
+    </h3>
+
+    <p>
+      Food • Coffee • Good Vibes
+    </p>
+
+    <p>
+      © 2026 THE URBAN CAFE
+    </p>
+
+  </footer>
+
+
+  <!-- INSTALL BUTTON -->
+  <button id="installBtn">
+    📲 Add to Home Screen
+  </button>
+
+
+  <script>
+
+    let deferredPrompt;
+
+    const installBtn =
+      document.getElementById("installBtn");
+
+
+    window.addEventListener(
+      "beforeinstallprompt",
+      function(event) {
+
+        event.preventDefault();
+
+        deferredPrompt = event;
+
+        installBtn.style.display = "block";
+
+      }
+    );
+
+
+    installBtn.addEventListener(
+      "click",
+      async function() {
+
+        if (!deferredPrompt) {
+
+          alert(
+            "Chrome ke menu (⋮) par tap karke 'Add to Home screen' select karein."
+          );
+
+          return;
+
+        }
+
+        deferredPrompt.prompt();
+
+        await deferredPrompt.userChoice;
+
+        deferredPrompt = null;
+
+        installBtn.style.display = "none";
+
+      }
+    );
+
+  </script>
+
+</body>
+  </html>
